@@ -1,0 +1,49 @@
+line_item,FY2024,FY2025,FY2026
+Revenue,1800,2100,2400
+COGS,1170,1390,1630
+Gross profit,630,710,770
+Operating expenses (cash),350,410,480
+EBITDA,280,300,290
+Depreciation,60,70,80
+EBIT,220,230,210
+Interest,40,48,60
+PBT,180,182,150
+Tax,45,45.5,37.5
+PAT,135,136.5,112.5
+Cash,160,126.5,34.0
+Receivables,210,280,380
+Inventory,250,340,460
+Current assets,620,746.5,874.0
+Net PPE,660,750,870
+Total assets,1280,1496.5,1744.0
+Payables,180,210,250
+Short-term debt,90,120,180
+Current liabilities,270,330,430
+Long-term debt,340,400,470
+Total liabilities,610,730,900
+Share capital,400,400,400
+Retained earnings,270,366.5,444.0
+Equity,670,766.5,844.0
+Liabilities + equity,1280,1496.5,1744.0
+Opening cash,100,160,126.5
+PAT (cash bridge),135,136.5,112.5
+Depreciation addback,60,70,80
+Receivables movement,-30,-70,-100
+Inventory movement,-30,-90,-120
+Payables movement,30,30,40
+Interest addback,40,48,60
+CFO,205,124.5,72.5
+Capex outflow,-120,-160,-200
+CFI,-120,-160,-200
+Debt movement,50,90,130
+Equity issuance,0,0,0
+Dividend outflow,-35,-40,-35
+Interest paid,-40,-48,-60
+CFF,-25,2,35
+Net cash change,60,-33.5,-92.5
+Closing cash (CF),160,126.5,34.0
+Free cash flow,85,-35.5,-127.5
+BS difference,0,0.0,0.0
+Cash difference,0,0.0,0.0
+PPE rollforward difference,0,0,0
+Equity rollforward difference,0,0.0,0.0
